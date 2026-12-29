@@ -1,5 +1,6 @@
-:root{color-scheme:light dark;--bg:light-dark(#fff,#171717);--ink:light-dark(#171717,#f0f0f0);--sub:light-dark(#565656,#b9b9b9);--line:light-dark(#dcdcdc,#3b3b3b);--soft:light-dark(#f4f4f4,#232323);--y:#ffd41d;--tint:light-dark(#fff3bf,#40370f);--link:light-dark(#0b4fc4,#8fb8ff);--on:light-dark(#171717,#ffd41d);--onk:light-dark(#fff,#171717);--foot:0px}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--y:#ffd41d;--foot:0px;--bg:#fff;--ink:#171717;--sub:#565656;--line:#dcdcdc;--soft:#f4f4f4;--tint:#fff3bf;--link:#0b4fc4;--on:#171717;--onk:#fff;}
+:root[data-theme=dark]{color-scheme:dark;--bg:#171717;--ink:#f0f0f0;--sub:#b9b9b9;--line:#3b3b3b;--soft:#232323;--tint:#40370f;--link:#8fb8ff;--on:#ffd41d;--onk:#171717;}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#171717;--ink:#f0f0f0;--sub:#b9b9b9;--line:#3b3b3b;--soft:#232323;--tint:#40370f;--link:#8fb8ff;--on:#ffd41d;--onk:#171717;}}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip;padding-bottom:calc(var(--foot) + 24px)}
 .in{max-width:1240px;margin-inline:auto;padding-inline:max(16px,3vw)}

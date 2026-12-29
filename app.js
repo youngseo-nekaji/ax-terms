@@ -1,4 +1,5 @@
 'use strict';
+window.axReady = true;
 (async () => {
 const $ = i => document.getElementById(i);
 const E = s => String(s ?? '').replace(/[&<>"']/g, c => '&#' + c.charCodeAt(0) + ';');

@@ -24,7 +24,7 @@ rm -f "$ROOT"/download/*.idsig
 # Windows
 cp -r "$ROOT/installers/windows" "$T/w"; cd "$T/w"
 rsvg-convert -w 256 "$ROOT/icons/icon.svg" -o i.png
-python3 -c "from PIL import Image; Image.open('i.png').save('ax.ico', sizes=[(n,n) for n in (16,24,32,48,64,128,256)])"
+python3 -c "from PIL import Image; Image.open('i.png').save('ax.ico', sizes=[(n,n) for n in (16,24,32,48,64,128,256)]); b=Image.new('RGB',(328,628),'#ffd41d'); i=Image.open('i.png').convert('RGBA'); b.paste(i,(36,186),i); b.save('side.bmp')"
 makensis -V2 -INPUTCHARSET UTF8 "-DOUT=$ROOT/download/AX-Terms-Windows-Setup.exe" setup.nsi
 
 # iPhone

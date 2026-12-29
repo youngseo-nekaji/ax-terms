@@ -8,6 +8,7 @@ Name "${APP}"
 OutFile "${OUT}"
 RequestExecutionLevel user
 InstallDir "$LOCALAPPDATA\Programs\AXTerms"
+ManifestDPIAware true
 SetCompressor /SOLID lzma
 VIProductVersion "1.0.0.0"
 VIAddVersionKey /LANG=1042 "ProductName" "${APP}"
@@ -16,6 +17,7 @@ VIAddVersionKey /LANG=1042 "FileVersion" "1.0.0"
 VIAddVersionKey /LANG=1042 "LegalCopyright" ""
 !define MUI_ICON "ax.ico"
 !define MUI_UNICON "ax.ico"
+!define MUI_WELCOMEFINISHPAGE_BITMAP "side.bmp"
 !define MUI_WELCOMEPAGE_TEXT "AI 용어를 단계별로 익히는 앱을 설치합니다.$\r$\n$\r$\n바탕 화면과 시작 메뉴에 바로 가기를 만들고, Edge 또는 Chrome을 앱 창으로 엽니다. 관리자 권한은 필요하지 않습니다."
 !define MUI_FINISHPAGE_RUN
 !define MUI_FINISHPAGE_RUN_TEXT "지금 열기"
