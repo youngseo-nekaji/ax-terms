@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources><string name="app_name">AX 용어집</string><color name="y">#ffd41d</color><color name="bg">#ffffff</color>
+<style name="App" parent="@android:style/Theme.Material.Light.NoActionBar"><item name="android:statusBarColor">@color/y</item><item name="android:navigationBarColor">#171717</item><item name="android:windowLightStatusBar">true</item><item name="android:windowBackground">@color/bg</item></style></resources>

@@ -142,7 +142,7 @@ ${done ? `<div class="res" role="status"><p class="ez"><b>${q.pick === q.id ? '�
 let ask = null, wipe = false;
 addEventListener('beforeinstallprompt', e => { e.preventDefault(); ask = e; if (!$('v-me').hidden) mine(); });
 addEventListener('appinstalled', () => { ask = null; if (!$('v-me').hidden) mine(); });
-const installed = () => matchMedia('(display-mode:standalone)').matches || navigator.standalone;
+const installed = () => matchMedia('(display-mode:standalone)').matches || navigator.standalone || navigator.userAgent.includes('AXTermsApp');
 function mine() {
   const chip = k => me[k].length ? `<div class="chips">${me[k].map(i => `<button type="button" data-go="${E(i)}">${E(B[i].name)}</button>`).join('')}</div>` : '';
   $('v-me').innerHTML = `<div class="me"><h1>${D.length}개 중 ${me.known.length}개를 익혔습니다</h1><p class="sub">카드에서 '알고 있어요'를 누르거나 퀴즈를 맞히면 올라갑니다.</p>
@@ -150,7 +150,7 @@ ${S.map(s => { const l = D.filter(x => x.stage === s.id), n = l.filter(x => has(
 <h2>다시 볼 용어</h2>${chip('again') || '<p class="sub">틀리거나 다시 보기로 한 용어가 여기에 모입니다.</p>'}
 <h2>즐겨찾기</h2>${chip('fav') || '<p class="sub">용어 설명에서 즐겨찾기를 누르면 여기에 모입니다.</p>'}
 <h2>설정</h2>
-<div class="set"><span>앱 설치<br><small>${installed() ? '이미 앱으로 사용 중입니다.' : ask ? '바탕화면이나 홈 화면에서 바로 열 수 있습니다.' : 'Edge·Chrome 메뉴에서 앱 설치 또는 홈 화면에 추가를 선택하세요.'}</small></span>${ask && !installed() ? '<button type="button" class="btn go" id="inst">설치</button>' : ''}</div>
+<div class="set"><span>앱 설치<br><small>${installed() ? '이미 앱으로 사용 중입니다.' : ask ? '바탕화면이나 홈 화면에서 바로 열 수 있습니다.' : 'Edge·Chrome 메뉴에서 앱 설치 또는 홈 화면에 추가를 선택하세요.'}</small></span>${installed() ? '' : `<span class="row">${ask ? '<button type="button" class="btn go" id="inst">설치</button>' : ''}<a href="install.html">기기별 설치 파일</a></span>`}</div>
 <div class="set"><label for="theme">화면 밝기</label><select id="theme">${[['', '기기 설정 따름'], ['light', '밝게'], ['dark', '어둡게']].map(([a, b]) => `<option value="${a}" ${a === me.theme ? 'selected' : ''}>${b}</option>`).join('')}</select></div>
 <div class="set"><span>학습 기록<br><small>이 기기에만 저장되며 다른 사람이나 기기와 공유되지 않습니다.</small></span>${wipe ? '<span class="row"><button type="button" class="btn go" id="wipe2">모두 지우기</button><button type="button" class="btn" id="keep">취소</button></span>' : '<button type="button" class="btn" id="wipe">기록 지우기</button>'}</div>
 <h2>참고한 공개 자료</h2><p class="sub">용어 기준일 ${E(data.updated)}. 외부 문장을 옮기지 않고 뜻을 확인해 새로 썼습니다. OWASP 자료는 CC BY-SA 4.0입니다.</p>

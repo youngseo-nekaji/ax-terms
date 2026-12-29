@@ -57,3 +57,5 @@ progress{width:100%;height:10px;appearance:none;border:0;border-radius:5px;backg
 .res{margin:16px 0}.big{font-size:44px;font-weight:700;line-height:1.2}
 .me h2{margin:36px 0 12px}.pg{display:grid;grid-template-columns:7.5em minmax(0,1fr) 5em;gap:12px;align-items:center;padding:8px 0}.pg span:last-child{text-align:right}
 .set{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px 16px;padding:12px 0;border-top:1px solid var(--line)}.src li{padding:6px 0;font-size:15px}
+a.btn{display:inline-flex;align-items:center;text-decoration:none;color:inherit}a.btn.go{color:var(--onk)}
+.inst section{border-top:1px solid var(--line);padding:22px 0}.inst h2{margin-bottom:12px}.inst ol{list-style:decimal;padding-left:1.4em;margin:12px 0}.inst li{padding:3px 0}.inst details p{margin:8px 0}

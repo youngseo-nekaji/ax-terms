@@ -4,6 +4,8 @@ AI 용어를 데이터구축, 챗봇, AI 에이전트, 자동화 순서로 익�
 
 앱 주소: https://youngseo-nekaji.github.io/ax-terms/
 
+설치 파일: https://youngseo-nekaji.github.io/ax-terms/install.html
+
 ## 용어 고치기
 
 1. GitHub에서 `data/terms.json`을 열고 연필 버튼을 누릅니다.
@@ -18,6 +20,10 @@ AI 용어를 데이터구축, 챗봇, AI 에이전트, 자동화 순서로 익�
 | `core` | `true`면 처음 볼 용어 |
 | `definition`, `analogy`, `detail` | 한 줄 정의, 비유, 풀이 |
 | `related` | 함께 볼 용어의 id 목록 |
+
+## 설치 파일 다시 만들기
+
+용어만 고칠 때는 다시 만들지 않아도 됩니다. 아이콘이나 앱 껍데기를 바꿀 때만 `installers/build.sh`를 실행합니다. Android는 `AndroidManifest.xml`의 `versionCode`를 올리고 **처음과 같은 서명 키**로 만들어야 기존 앱 위에 업데이트됩니다. 서명 키는 저장소에 올리지 마세요.
 
 ## 주의
 
