@@ -1,0 +1,10 @@
+desktop: True
+target:   icon ,0
+startmenu: True
+
+DisplayName     : AX 용어집
+UninstallString : "C:\Users\runneradmin\AppData\Local\Programs\AXTerms\uninstall.exe"
+
+window: AX 용어집
+after uninstall: False False False
+

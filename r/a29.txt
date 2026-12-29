@@ -1,0 +1,40 @@
+Performing Streamed Install
+Success
+Starting: Intent { cmp=io.github.youngseonekaji.axterms/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.youngseonekaji.axterms/.MainActivity
+TotalTime: 2556
+WaitTime: 2560
+Complete
+          state=RESUMED stopped=false delayedResume=false finishing=false
+    mResumedActivity: ActivityRecord{d101e3b u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t5}
+Success
+Starting: Intent { cmp=io.github.youngseonekaji.axterms/.MainActivity }
+Status: ok
+LaunchState: COLD
+Activity: io.github.youngseonekaji.axterms/.MainActivity
+TotalTime: 623
+WaitTime: 626
+Complete
+OFFLINE
+12-29 01:45:48.376  6154  6154 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 01:45:48.380  6154  6154 I AndroidRuntime: Using default boot image
+12-29 01:45:48.380  6154  6154 I AndroidRuntime: Leaving lock profiling enabled
+12-29 01:45:48.477  6154  6154 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-29 01:45:48.480  6154  6154 D AndroidRuntime: Shutting down VM
+12-29 01:45:48.501  6154  6164 I AndroidRuntime: NOTE: attach of thread 'Binder:6154_1' failed
+12-29 01:45:48.710  6166  6166 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 01:45:48.713  6166  6166 I AndroidRuntime: Using default boot image
+12-29 01:45:48.714  6166  6166 I AndroidRuntime: Leaving lock profiling enabled
+12-29 01:45:49.049  6166  6166 D AndroidRuntime: Calling main entry com.android.commands.svc.Svc
+12-29 01:45:49.072  6166  6166 D AndroidRuntime: Shutting down VM
+12-29 01:45:49.081  6166  6198 I AndroidRuntime: NOTE: attach of thread 'Binder:6166_2' failed
+12-29 01:45:57.368  6292  6292 E chromium: [ERROR:filesystem_posix.cc(89)] stat /data/user/0/io.github.youngseonekaji.axterms/cache/WebView/Crashpad: No such file or directory (2)
+12-29 01:45:57.368  6292  6292 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/io.github.youngseonekaji.axterms/cache/WebView/Crashpad: No such file or directory (2)
+12-29 01:45:58.067  6292  6292 I chromium: [INFO:CONSOLE(5)] "Uncaught SyntaxError: Unexpected token ?", source: https://youngseo-nekaji.github.io/ax-terms/app.js (5)
+12-29 01:46:17.975  6720  6720 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-29 01:46:17.986  6720  6720 I AndroidRuntime: Using default boot image
+12-29 01:46:17.986  6720  6720 I AndroidRuntime: Leaving lock profiling enabled
+12-29 01:46:18.124  6720  6720 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-29 01:46:19.175  6720  6720 D AndroidRuntime: Shutting down VM
